@@ -1,0 +1,243 @@
+2026-05-09 21:07:00,418 - api - INFO - API started
+2026-05-09 21:07:30,261 - api - INFO - API shutting down
+2026-05-09 21:07:31,383 - api - INFO - API started
+2026-05-09 21:13:23,876 - api - INFO - API shutting down
+2026-05-09 21:13:31,579 - api - INFO - API started
+2026-05-09 21:18:19,573 - api - INFO - API shutting down
+2026-05-09 21:18:21,288 - api - INFO - API started
+2026-05-09 21:18:48,122 - api - INFO - API shutting down
+2026-05-09 21:18:49,315 - api - INFO - API started
+2026-05-09 21:20:13,809 - api - INFO - API shutting down
+2026-05-09 21:20:15,565 - api - INFO - API started
+2026-05-09 21:20:52,733 - api - INFO - API shutting down
+2026-05-09 21:20:53,984 - api - INFO - API started
+2026-05-09 21:22:47,993 - api - INFO - API shutting down
+2026-05-09 21:22:53,521 - api - INFO - API started
+2026-05-09 21:26:56,703 - api - INFO - API shutting down
+2026-05-09 21:26:58,489 - api - INFO - API started
+2026-05-09 21:26:59,898 - api - INFO - API shutting down
+2026-05-09 21:27:01,070 - api - INFO - API started
+2026-05-09 21:27:56,618 - api - INFO - API shutting down
+2026-05-09 21:28:02,693 - api - INFO - API started
+2026-05-10 17:35:43,780 - api - INFO - API started
+2026-05-10 17:36:01,143 - api - INFO - API shutting down
+2026-05-10 17:36:05,762 - api - INFO - API started
+2026-05-10 17:39:48,782 - api - INFO - API shutting down
+2026-05-10 18:08:08,787 - api - INFO - API started
+2026-05-10 18:08:25,713 - api - INFO - GET /overall_counts called
+2026-05-10 18:08:25,716 - api - INFO - Starting all count queries concurrently
+2026-05-10 18:08:25,718 - api - INFO - Starting count query for customers
+2026-05-10 18:08:25,719 - api - INFO - Starting count query for orders
+2026-05-10 18:08:25,721 - api - INFO - Starting count query for products
+2026-05-10 18:08:25,723 - api - INFO - Starting count query for employees
+2026-05-10 18:08:25,741 - api - INFO - Starting count query for offices
+2026-05-10 18:08:25,741 - api - INFO - Starting count query for payments
+2026-05-10 18:08:25,743 - api - INFO - Starting count query for orderdetails
+2026-05-10 18:08:25,752 - api - INFO - Starting count query for productlines
+2026-05-10 18:08:25,922 - api - INFO - Completed count query for employees: 23
+2026-05-10 18:08:25,927 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:08:25,929 - api - INFO - Completed count query for offices: 7
+2026-05-10 18:08:25,933 - api - INFO - Completed count query for productlines: 7
+2026-05-10 18:08:25,933 - api - INFO - Completed count query for products: 110
+2026-05-10 18:08:25,935 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-10 18:08:25,935 - api - INFO - Completed count query for orders: 326
+2026-05-10 18:08:25,935 - api - INFO - Completed count query for payments: 273
+2026-05-10 18:08:25,946 - api - INFO - Async gather complete in 0.230s
+2026-05-10 18:08:25,948 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-10 18:08:26,007 - api - INFO - Database connection opened
+2026-05-10 18:08:26,009 - api - INFO - Database connection closed
+2026-05-10 18:08:51,545 - api - INFO - API shutting down
+2026-05-10 18:08:54,246 - api - INFO - API started
+2026-05-10 18:09:49,531 - api - INFO - API started
+2026-05-10 18:10:07,243 - api - INFO - GET /overall_counts called
+2026-05-10 18:10:07,244 - api - INFO - Starting all count queries concurrently
+2026-05-10 18:10:07,246 - api - INFO - Starting count query for customers
+2026-05-10 18:10:07,248 - api - INFO - Starting count query for orders
+2026-05-10 18:10:07,253 - api - INFO - Starting count query for products
+2026-05-10 18:10:07,255 - api - INFO - Starting count query for employees
+2026-05-10 18:10:07,257 - api - INFO - Starting count query for offices
+2026-05-10 18:10:07,264 - api - INFO - Starting count query for payments
+2026-05-10 18:10:07,268 - api - INFO - Starting count query for orderdetails
+2026-05-10 18:10:07,273 - api - INFO - Starting count query for productlines
+2026-05-10 18:10:07,383 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:10:07,428 - api - INFO - Completed count query for employees: 23
+2026-05-10 18:10:07,484 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-10 18:10:07,492 - api - INFO - Completed count query for orders: 326
+2026-05-10 18:10:07,496 - api - INFO - Completed count query for offices: 7
+2026-05-10 18:10:07,504 - api - INFO - Completed count query for products: 110
+2026-05-10 18:10:07,513 - api - INFO - Completed count query for payments: 273
+2026-05-10 18:10:07,525 - api - INFO - Completed count query for productlines: 7
+2026-05-10 18:10:07,526 - api - INFO - Async gather complete in 0.283s
+2026-05-10 18:10:07,527 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-10 18:10:07,560 - api - INFO - Database connection opened
+2026-05-10 18:10:07,562 - api - INFO - GET /customers/count
+2026-05-10 18:10:07,562 - api - INFO - Starting count query for customers
+2026-05-10 18:10:07,564 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:10:07,564 - api - INFO - /customers/count responded with 122
+2026-05-10 18:10:07,568 - api - INFO - Database connection closed
+2026-05-10 18:10:17,349 - api - INFO - API shutting down
+2026-05-10 18:10:19,451 - api - INFO - API started
+2026-05-10 18:13:57,066 - api - INFO - API started
+2026-05-10 18:14:33,753 - api - INFO - API shutting down
+2026-05-10 18:14:54,816 - api - INFO - API shutting down
+2026-05-10 18:16:13,758 - api - INFO - API started
+2026-05-10 18:18:56,091 - api - INFO - API shutting down
+2026-05-10 18:19:43,566 - api - INFO - API started
+2026-05-10 18:20:00,630 - api - INFO - Database connection opened
+2026-05-10 18:20:00,631 - api - INFO - GET /customers/count
+2026-05-10 18:20:00,631 - api - INFO - Starting count query for customers
+2026-05-10 18:20:00,701 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:20:00,702 - api - INFO - /customers/count responded with 122
+2026-05-10 18:20:00,707 - api - INFO - Database connection closed
+2026-05-10 18:20:00,735 - api - INFO - GET /overall_counts called
+2026-05-10 18:20:00,736 - api - INFO - Starting all count queries concurrently
+2026-05-10 18:20:00,739 - api - INFO - Starting count query for customers
+2026-05-10 18:20:00,741 - api - INFO - Starting count query for orders
+2026-05-10 18:20:00,743 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:20:00,744 - api - INFO - Starting count query for products
+2026-05-10 18:20:00,751 - api - INFO - Starting count query for employees
+2026-05-10 18:20:00,754 - api - INFO - Starting count query for offices
+2026-05-10 18:20:00,760 - api - INFO - Starting count query for payments
+2026-05-10 18:20:00,761 - api - INFO - Starting count query for orderdetails
+2026-05-10 18:20:00,764 - api - INFO - Completed count query for products: 110
+2026-05-10 18:20:00,768 - api - INFO - Starting count query for productlines
+2026-05-10 18:20:00,787 - api - INFO - Completed count query for orders: 326
+2026-05-10 18:20:00,801 - api - INFO - Completed count query for employees: 23
+2026-05-10 18:20:00,803 - api - INFO - Completed count query for offices: 7
+2026-05-10 18:20:00,865 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-10 18:20:00,869 - api - INFO - Completed count query for productlines: 7
+2026-05-10 18:20:00,877 - api - INFO - Completed count query for payments: 273
+2026-05-10 18:20:00,885 - api - INFO - Async gather complete in 0.149s
+2026-05-10 18:20:00,885 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-10 18:22:04,130 - api - INFO - Database connection opened
+2026-05-10 18:22:04,132 - api - INFO - GET /customers/count
+2026-05-10 18:22:04,132 - api - INFO - Starting count query for customers
+2026-05-10 18:22:04,133 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:22:04,134 - api - INFO - /customers/count responded with 122
+2026-05-10 18:22:04,137 - api - INFO - Database connection closed
+2026-05-10 18:22:04,160 - api - INFO - GET /overall_counts called
+2026-05-10 18:22:04,161 - api - INFO - Starting all count queries concurrently
+2026-05-10 18:22:04,162 - api - INFO - Starting count query for customers
+2026-05-10 18:22:04,163 - api - INFO - Starting count query for orders
+2026-05-10 18:22:04,168 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:22:04,169 - api - INFO - Completed count query for orders: 326
+2026-05-10 18:22:04,171 - api - INFO - Starting count query for products
+2026-05-10 18:22:04,173 - api - INFO - Starting count query for employees
+2026-05-10 18:22:04,177 - api - INFO - Completed count query for products: 110
+2026-05-10 18:22:04,179 - api - INFO - Completed count query for employees: 23
+2026-05-10 18:22:04,183 - api - INFO - Starting count query for orderdetails
+2026-05-10 18:22:04,184 - api - INFO - Starting count query for productlines
+2026-05-10 18:22:04,181 - api - INFO - Starting count query for offices
+2026-05-10 18:22:04,181 - api - INFO - Starting count query for payments
+2026-05-10 18:22:04,191 - api - INFO - Completed count query for productlines: 7
+2026-05-10 18:22:04,193 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-10 18:22:04,192 - api - INFO - Completed count query for payments: 273
+2026-05-10 18:22:04,194 - api - INFO - Completed count query for offices: 7
+2026-05-10 18:22:04,197 - api - INFO - Async gather complete in 0.036s
+2026-05-10 18:22:04,199 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-10 18:22:31,256 - api - INFO - API shutting down
+2026-05-10 18:23:25,270 - api - INFO - API started
+2026-05-10 18:24:04,622 - api - INFO - Database connection opened
+2026-05-10 18:24:04,623 - api - INFO - GET /customers/count
+2026-05-10 18:24:04,623 - api - INFO - Starting count query for customers
+2026-05-10 18:24:04,666 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:24:04,666 - api - INFO - /customers/count responded with 122
+2026-05-10 18:24:04,670 - api - INFO - Database connection closed
+2026-05-10 18:24:43,792 - api - INFO - API shutting down
+2026-05-10 18:24:46,200 - api - INFO - API started
+2026-05-10 18:24:48,413 - api - INFO - API shutting down
+2026-05-10 18:24:50,445 - api - INFO - API started
+2026-05-10 18:31:05,749 - api - INFO - API shutting down
+2026-05-10 18:34:50,892 - api - INFO - API started
+2026-05-10 18:35:45,323 - api - INFO - Database connection opened
+2026-05-10 18:35:45,325 - api - INFO - GET /customers?skip=0&limit=10
+2026-05-10 18:35:45,325 - api - INFO - Fetching customers with skip=0, limit=10
+2026-05-10 18:35:45,388 - api - INFO - Database connection closed
+2026-05-10 18:44:21,245 - api - INFO - API shutting down
+2026-05-10 18:48:41,036 - api - INFO - API started
+2026-05-10 18:48:58,185 - api - INFO - Database connection opened
+2026-05-10 18:48:58,186 - api - INFO - GET /customers/count
+2026-05-10 18:48:58,186 - api - INFO - Starting count query for customers
+2026-05-10 18:48:58,228 - api - INFO - Completed count query for customers: 122
+2026-05-10 18:48:58,228 - api - INFO - /customers/count responded with 122
+2026-05-10 18:48:58,231 - api - INFO - Database connection closed
+2026-05-10 18:51:36,436 - api - INFO - API shutting down
+2026-05-10 19:00:12,362 - api - INFO - API started
+2026-05-10 19:00:33,988 - api - INFO - GET /overall_counts called
+2026-05-10 19:00:33,988 - api - INFO - Starting all count queries concurrently
+2026-05-10 19:00:33,991 - api - INFO - Starting count query for customers
+2026-05-10 19:00:33,995 - api - INFO - Starting count query for orders
+2026-05-10 19:00:33,997 - api - INFO - Starting count query for employees
+2026-05-10 19:00:33,996 - api - INFO - Starting count query for products
+2026-05-10 19:00:34,000 - api - INFO - Starting count query for offices
+2026-05-10 19:00:34,002 - api - INFO - Starting count query for payments
+2026-05-10 19:00:34,010 - api - INFO - Starting count query for orderdetails
+2026-05-10 19:00:34,014 - api - INFO - Starting count query for productlines
+2026-05-10 19:00:34,048 - api - INFO - Completed count query for orders: 326
+2026-05-10 19:00:34,056 - api - INFO - Completed count query for customers: 122
+2026-05-10 19:00:34,060 - api - INFO - Completed count query for offices: 7
+2026-05-10 19:00:34,065 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-10 19:00:34,069 - api - INFO - Completed count query for employees: 23
+2026-05-10 19:00:34,089 - api - INFO - Completed count query for products: 110
+2026-05-10 19:00:34,104 - api - INFO - Completed count query for payments: 273
+2026-05-10 19:00:34,107 - api - INFO - Completed count query for productlines: 7
+2026-05-10 19:00:34,120 - api - INFO - Async gather complete in 0.132s
+2026-05-10 19:00:34,122 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-12 14:00:12,973 - api - INFO - Starting count query for customers
+2026-05-12 14:00:13,053 - api - INFO - Completed count query for customers: 122
+2026-05-12 14:00:13,053 - api - INFO - Starting count query for orders
+2026-05-12 14:00:13,058 - api - INFO - Completed count query for orders: 326
+2026-05-12 14:00:13,058 - api - INFO - Starting count query for products
+2026-05-12 14:00:13,061 - api - INFO - Completed count query for products: 110
+2026-05-12 14:00:46,805 - api - INFO - Database connection opened
+2026-05-12 14:00:46,806 - api - INFO - GET /customers/count
+2026-05-12 14:00:46,807 - api - INFO - Starting count query for customers
+2026-05-12 14:00:46,833 - api - INFO - Completed count query for customers: 122
+2026-05-12 14:00:46,833 - api - INFO - /customers/count responded with 122
+2026-05-12 14:00:46,834 - api - INFO - Database connection closed
+2026-05-12 14:00:46,838 - api - INFO - Database connection opened
+2026-05-12 14:00:46,839 - api - INFO - GET /orders/count
+2026-05-12 14:00:46,839 - api - INFO - Starting count query for orders
+2026-05-12 14:00:46,840 - api - INFO - Completed count query for orders: 326
+2026-05-12 14:00:46,841 - api - INFO - /orders/count responded with 326
+2026-05-12 14:00:46,842 - api - INFO - Database connection closed
+2026-05-12 14:00:46,847 - api - INFO - GET /overall_counts called
+2026-05-12 14:00:46,847 - api - INFO - Starting all count queries concurrently
+2026-05-12 14:00:46,848 - api - INFO - Starting count query for customers
+2026-05-12 14:00:46,850 - api - INFO - Starting count query for orders
+2026-05-12 14:00:46,850 - api - INFO - Starting count query for products
+2026-05-12 14:00:46,853 - api - INFO - Starting count query for employees
+2026-05-12 14:00:46,853 - api - INFO - Completed count query for customers: 122
+2026-05-12 14:00:46,857 - api - INFO - Starting count query for payments
+2026-05-12 14:00:46,854 - api - INFO - Starting count query for offices
+2026-05-12 14:00:46,860 - api - INFO - Starting count query for orderdetails
+2026-05-12 14:00:46,862 - api - INFO - Starting count query for productlines
+2026-05-12 14:00:46,868 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-12 14:00:46,907 - api - INFO - Completed count query for orders: 326
+2026-05-12 14:00:46,910 - api - INFO - Completed count query for payments: 273
+2026-05-12 14:00:46,911 - api - INFO - Completed count query for employees: 23
+2026-05-12 14:00:46,915 - api - INFO - Completed count query for offices: 7
+2026-05-12 14:00:46,924 - api - INFO - Completed count query for products: 110
+2026-05-12 14:00:46,924 - api - INFO - Completed count query for productlines: 7
+2026-05-12 14:00:46,926 - api - INFO - Async gather complete in 0.079s
+2026-05-12 14:00:46,927 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-12 14:26:13,573 - api - INFO - GET /overall_counts called
+2026-05-12 14:26:13,573 - api - INFO - Starting all count queries concurrently
+2026-05-12 14:26:13,580 - api - INFO - Starting count query for customers
+2026-05-12 14:26:13,581 - api - INFO - Starting count query for orders
+2026-05-12 14:26:13,582 - api - INFO - Starting count query for products
+2026-05-12 14:26:13,586 - api - INFO - Starting count query for offices
+2026-05-12 14:26:13,584 - api - INFO - Starting count query for employees
+2026-05-12 14:26:13,598 - api - INFO - Starting count query for payments
+2026-05-12 14:26:13,604 - api - INFO - Starting count query for orderdetails
+2026-05-12 14:26:13,611 - api - INFO - Starting count query for productlines
+2026-05-12 14:26:13,662 - api - INFO - Completed count query for employees: 23
+2026-05-12 14:26:13,667 - api - INFO - Completed count query for orders: 326
+2026-05-12 14:26:13,667 - api - INFO - Completed count query for products: 110
+2026-05-12 14:26:13,670 - api - INFO - Completed count query for payments: 273
+2026-05-12 14:26:13,670 - api - INFO - Completed count query for customers: 122
+2026-05-12 14:26:13,683 - api - INFO - Completed count query for orderdetails: 2996
+2026-05-12 14:26:13,684 - api - INFO - Completed count query for productlines: 7
+2026-05-12 14:26:13,684 - api - INFO - Completed count query for offices: 7
+2026-05-12 14:26:13,696 - api - INFO - Async gather complete in 0.123s
+2026-05-12 14:26:13,696 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
