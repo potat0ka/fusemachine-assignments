@@ -241,3 +241,4 @@
 2026-05-12 14:26:13,684 - api - INFO - Completed count query for offices: 7
 2026-05-12 14:26:13,696 - api - INFO - Async gather complete in 0.123s
 2026-05-12 14:26:13,696 - api - INFO - /overall_counts response: {'customers': 122, 'orders': 326, 'products': 110, 'employees': 23, 'offices': 7, 'payments': 273, 'orderdetails': 2996, 'productlines': 7}
+2026-05-13 15:47:20,539 - api - INFO - API started

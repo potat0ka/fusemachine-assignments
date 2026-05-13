@@ -1,4 +1,4 @@
-#!/home/pepsy/Downloads/Fusemachine-AI-Fellowship/assignment/week2/fuse-db-assignment/.venv/bin/python3
+#!/data/Fusemachine-AI-Fellowship/assignment/week2/fuse-db-assignment/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
